@@ -1,0 +1,13 @@
+port=COM10
+baud=921600
+sample_rate_hz=10000
+bits=12
+cv2_tick_start=1652788744107000
+cv2_tick_freq=1000000000.0
+start_time=20260320_153259
+format=uint16_le
+cv2_tick_end=1653135045164700
+total_samples=3448080
+duration_s=346.301
+errors=2
+marks_received=0
